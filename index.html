@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <center><h1>alquiler de equipos</h1></center>
+    <div class="container">
+    <input id="nombre" type="text" placeholder="nombre"><br>
+    <input id="identificacion" type="text" placeholder="id"><br>
+    <input id="correo" type="text" placeholder="email"><br>
+    <input id="celular" type="text" placeholder="telefono"><br>
+    <input id="numEq" type="number" placeholder="numero de equipos"><br>
+    <input id="diasA" type="number" placeholder="dias alquiler"><br>
+    <input id="diasE" type="number" placeholder="dias extras"><br>
+
+    <select id="opcion">
+    <option value="">tipo de servicio</option>
+    <option value="ciudad">Dentro de la ciudad</option>
+    <option value="fuera">Fuera de la ciudad</option>
+    <option value="establecimiento">Dentro del establecimiento</option>
+    </select>
+    </div>
+    <button onclick="generarFactura()">generar factura</button>
+    <script src="main.js"></script>
+</body>
+</html>
